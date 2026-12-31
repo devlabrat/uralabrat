@@ -1,0 +1,29 @@
+[package]
+name = "uralabrat"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "s"
+strip = "debuginfo"
+
+[dependencies]
+wasm-bindgen = "0.2.130"
+web-sys = { version = "0.3.107", features = [
+    "AddEventListenerOptions",
+    "AudioContext",
+    "AudioDestinationNode",
+    "AudioParam",
+    "Document",
+    "DomTokenList",
+    "GainNode",
+    "HtmlButtonElement",
+    "HtmlMediaElement",
+    "MediaElementAudioSourceNode",
+    "Window",
+    "console",
+] }
