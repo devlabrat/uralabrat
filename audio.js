@@ -17,7 +17,7 @@ async function startBackgroundAudio() {
     const audioContext = new AudioContext();
     const source = audioContext.createMediaElementSource(audio);
     const gain = audioContext.createGain();
-    gain.gain.value = 0.13;
+    gain.gain.value = 0.117;
     source.connect(gain).connect(audioContext.destination);
 
     await Promise.all([audioContext.resume(), audio.play()]);
