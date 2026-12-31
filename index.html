@@ -4,14 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>uralabrat.com</title>
+  <script>document.documentElement.classList.add('entering');</script>
   <link rel="stylesheet" href="style.css">
   <script src="audio.js" defer></script>
 </head>
-<body>
-  <main>
+<body class="homepage">
+  <main id="test-pattern" tabindex="-1">
     <img src="assets/test-pattern.png" width="768" height="576"
          alt="Philips PM5544 television test pattern">
   </main>
+  <button id="enter-site" type="button">ENTER SITE</button>
   <audio id="background-audio" src="assets/DeadAir.mp3" loop preload="none"></audio>
 </body>
 </html>

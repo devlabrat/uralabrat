@@ -21,3 +21,56 @@ img {
   max-height: calc(100vh - 2 * var(--gutter));
   max-height: calc(100dvh - 2 * var(--gutter));
 }
+
+.homepage {
+  --button-fade: 4s;
+  --pattern-fade: 6s;
+  transition: background-color var(--pattern-fade) ease var(--button-fade);
+}
+
+.entering .homepage {
+  background: #000;
+}
+
+#test-pattern {
+  opacity: 1;
+  transition: opacity var(--pattern-fade) ease var(--button-fade);
+}
+
+.entering #test-pattern {
+  opacity: 0;
+}
+
+#enter-site {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid #777;
+  border-radius: 0.2rem;
+  background: #aaa;
+  color: #600;
+  font: 700 0.8rem system-ui, sans-serif;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity var(--button-fade) ease, visibility 0s linear var(--button-fade);
+}
+
+.entering #enter-site {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .homepage,
+  #test-pattern,
+  #enter-site {
+    transition: none;
+  }
+}
